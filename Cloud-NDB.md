@@ -1,0 +1,1 @@
+Cloud NDB is an Object Document Mapper for Firestore in Datastore mode.
