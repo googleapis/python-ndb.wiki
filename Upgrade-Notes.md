@@ -7,5 +7,7 @@ Server side IN queries are now supported.  However, they have the following cave
 
 Server side IN queries may require different indexes than those done client side.
 
-The server side `!=` operator does not work with the Datastore emulator.  Instead the Cloud Firestore
-emulator needs to be used.  Try `gcloud emulators firestore start --database-mode=datastore-mode`
+The server side `!=` operator does not work with the Datastore emulator.  Instead use the Cloud Firestore
+emulator or switch the query to `ndb.OR(x > 1, x < 1)`.
+
+To use the Cloud Firestore emulator, use `gcloud emulators firestore start --database-mode=datastore-mode`
